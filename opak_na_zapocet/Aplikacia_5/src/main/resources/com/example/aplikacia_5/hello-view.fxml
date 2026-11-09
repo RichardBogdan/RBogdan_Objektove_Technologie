@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+
+
+<Pane fx:id="root" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.aplikacia_5.HelloController">
+   <children>
+      <TextArea fx:id="ta" layoutX="87.0" layoutY="140.0" prefHeight="200.0" prefWidth="200.0" />
+      <TextField fx:id="tf" layoutX="151.0" layoutY="46.0" />
+      <Button layoutX="50.0" layoutY="46.0" mnemonicParsing="false" onAction="#odoslat" text="odoslat" />
+   </children>
+</Pane>
