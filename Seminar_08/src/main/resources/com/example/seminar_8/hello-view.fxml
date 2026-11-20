@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+
+<BorderPane fx:id="root" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.seminar_8.HelloController">
+   <center>
+      <HBox prefHeight="100.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <TableView fx:id="t1" prefHeight="400.0" prefWidth="317.0">
+              <columns>
+                <TableColumn fx:id="t1idCol" prefWidth="63.0" text="id" />
+                <TableColumn fx:id="t1dateCol" prefWidth="85.0" text="date" />
+                  <TableColumn fx:id="t1statusCol" prefWidth="115.0" text="status" />
+              </columns>
+               <HBox.margin>
+                  <Insets right="10.0" />
+               </HBox.margin>
+            </TableView>
+            <TableView fx:id="t2" prefHeight="400.0" prefWidth="339.0">
+              <columns>
+                <TableColumn fx:id="t2nameCol" prefWidth="76.0" text="name" />
+                <TableColumn fx:id="t2categoryCol" prefWidth="74.0" text="category" />
+                  <TableColumn fx:id="t2priceCol" minWidth="0.0" prefWidth="49.0" text="price" />
+                  <TableColumn fx:id="t2quantityCol" prefWidth="86.0" text="quantity" />
+              </columns>
+               <HBox.margin>
+                  <Insets left="10.0" />
+               </HBox.margin>
+            </TableView>
+         </children>
+         <BorderPane.margin>
+            <Insets bottom="30.0" left="15.0" right="15.0" top="25.0" />
+         </BorderPane.margin>
+      </HBox>
+   </center>
+   <bottom>
+      <Pane fx:id="paneBottom" prefHeight="39.0" prefWidth="600.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label fx:id="invoiceTotal" layoutX="14.0" layoutY="1.0" text="Label">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+   </bottom>
+</BorderPane>
