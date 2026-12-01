@@ -54,6 +54,7 @@ public class HelloController {
             }
         });
 
+
         try {
             conn = DriverManager.getConnection(URL, USERNAME, PASSWORD);
             System.out.println("Vsetko OK");
